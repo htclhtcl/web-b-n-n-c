@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiệm Trà Sinh Viên - Xuân Quang</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="nav-container">
+        <a href="#" class="logo">🧋 XUÂN QUANG TEA</a>
+        <nav>
+            <a href="#tra-sua">Trà Sữa</a>
+            <a href="#tra-trai-cay">Trà Trái Cây</a>
+        </nav>
+    </div>
+</header>
+
+<div class="hero">
+    <h1>MENU SINH VIÊN SIÊU RẺ ✌️</h1>
+    <p>DNU_CNTT_18-9 - Giao nhanh trong 15 phút</p>
+</div>
+
+<div class="container">
+    <div id="tra-sua" class="section-title">Trà Sữa Đậm Vị</div>
+    <div class="menu-grid" id="list-tra-sua"></div>
+
+    <div id="tra-trai-cay" class="section-title">Trà Chanh & Trái Cây</div>
+    <div class="menu-grid" id="list-tra-trai-cay"></div>
+</div>
+
+<div id="form-container">
+    <h2 style="color: var(--secondary)">Hoàn Tất Đơn Hàng</h2>
+    <p>Vui lòng kiểm tra lại danh sách món và điền thông tin giao hàng.</p>
+    <iframe id="google-form" src="" width="100%" height="700" frameborder="0" marginheight="0" marginwidth="0">Đang tải…</iframe>
+    <button onclick="document.getElementById('form-container').style.display='none'" style="margin-top:20px; padding:10px 30px; border-radius:50px; border:none; background:#ff4757; color:white; cursor:pointer; font-weight:bold;">Hủy đơn hàng</button>
+</div>
+
+<div class="cart-float">
+    <button id="btn-checkout" onclick="checkout()">Xem đơn hàng (0 món)</button>
+</div>
+
+<script src="javascript.js"></script>
+</body>
+</html>
